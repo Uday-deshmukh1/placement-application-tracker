@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Track applications, interview stages and follow-up dates in a local workspace."
+    />
+    <title>Placement Application Tracker</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong>LOCAL TOOLS / 01</strong><span>Free · No account needed</span>
+      </nav>
+      <h1>One calm place for your next career move.</h1>
+      <p>
+        Track applications, interview stages and follow-up dates in a local
+        workspace.
+      </p>
+    </header>
+    <main>
+      <h2>Placement Application Tracker</h2>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div id="stats" class="stats"></div>
+      <div class="grid">
+        <section class="panel">
+          <h2>Application details</h2>
+          <form id="application-form">
+            <input type="hidden" name="id" id="id" /><label for="company"
+              >Company</label
+            ><input
+              id="company"
+              name="company"
+              type="text"
+              maxlength="200"
+              required
+            /><label for="role">Role</label
+            ><input
+              id="role"
+              name="role"
+              type="text"
+              maxlength="200"
+              required
+            /><label for="stage">Stage</label
+            ><select id="stage" name="stage">
+              <option>Wishlist</option>
+              <option>Applied</option>
+              <option>Assessment</option>
+              <option>Interview</option>
+              <option>Offer</option>
+              <option>Rejected</option></select
+            ><label for="follow_up">Next follow-up</label
+            ><input
+              id="follow_up"
+              name="follow_up"
+              type="date"
+              required
+            /><label for="notes">Notes (optional)</label
+            ><textarea id="notes" name="notes" maxlength="2000"></textarea
+            ><button type="submit">Save application</button>
+          </form>
+          <button id="reset" class="secondary">New application</button>
+        </section>
+        <section class="panel">
+          <h2>Your pipeline</h2>
+          <label for="search">Search company or role</label
+          ><input id="search" placeholder="Search applications" /><label
+            for="filter"
+            >Stage filter</label
+          ><select id="filter" name="filter">
+            <option>All</option>
+            <option>Wishlist</option>
+            <option>Applied</option>
+            <option>Assessment</option>
+            <option>Interview</option>
+            <option>Offer</option>
+            <option>Rejected</option></select
+          ><button id="export" class="secondary">Export JSON</button>
+          <div id="list"></div>
+        </section>
+      </div>
+      <footer>
+        Runs on your computer. No API keys, subscriptions or remote assets.
+      </footer>
+    </main>
+  </body>
+</html>
