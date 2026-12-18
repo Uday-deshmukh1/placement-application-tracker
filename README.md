@@ -107,7 +107,7 @@ Demonstrate the main workflow, show one failure case, walk through a test, and e
 
 Single-user only. No scraping, email reminders or automatic applications. JSON export is a snapshot; restore uses the SQLite backup.
 
-This is a personal, local application. It has no cloud synchronization, accounts, telemetry or paid integrations. Source code deliberately has no explanatory comments; design explanations live in this README.
+This is a personal, local application. It has no cloud synchronization, accounts, telemetry or paid integrations.
 
 ## Troubleshooting
 
@@ -116,6 +116,10 @@ This is a personal, local application. It has no cloud synchronization, accounts
 - Save asks you to refresh: the server restarted; reload to get the new token.
 - Storage unavailable: check disk space and write access to the data folder.
 - Python missing: install Python 3.11+ and restart your terminal.
+
+## Review exercise
+
+Create an application with a fictional company and role, move it through the available statuses, then refresh to verify persistence. Inspect the dashboard counts and export using sample data. Discuss why a status history is different from a current-status field.
 
 ## Possible next steps
 
